@@ -12,9 +12,9 @@ public enum HoneyNotifyInterruptionLevel: String, CaseIterable, Sendable {
 }
 
 public final class HoneyNotify {
-    private let baseURL: URL
-    private let clientKey: String
-    private let session: URLSession
+    let baseURL: URL
+    let clientKey: String
+    let session: URLSession
 
     public init(baseURL: URL, clientKey: String, session: URLSession = .shared) {
         self.baseURL = baseURL
